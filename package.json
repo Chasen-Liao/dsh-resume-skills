@@ -1,0 +1,10 @@
+{
+  "name": "dsh-resume-skills",
+  "version": "1.0.0",
+  "description": "Resume Skills as a DeepSeek Harness agent preset: resume workflow skills plus a bundled Canvas editor tool.",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "parse5": "^8.0.1"
+  }
+}

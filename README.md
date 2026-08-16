@@ -15,6 +15,37 @@
 
 要求：本机已安装 DeepSeek Harness 和 Node.js 20+。
 
+### 方式一：一键安装（推荐）
+
+**Windows（PowerShell）：**
+
+```powershell
+irm https://raw.githubusercontent.com/Chasen-Liao/dsh-resume-skills/main/install.ps1 | iex
+```
+
+**macOS / Linux（bash）：**
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Chasen-Liao/dsh-resume-skills/main/install.sh | bash
+```
+
+脚本会自动下载插件、复制到 `~/.dsh/.agent-presets/resume-skills/` 并运行 `npm install`。安装完成后新建一个 DSH 会话，在会话选择器中选择「简历技能」预设。
+
+更新到最新版（覆盖旧目录）：
+
+```powershell
+# Windows
+$s = irm https://raw.githubusercontent.com/Chasen-Liao/dsh-resume-skills/main/install.ps1; iex "$s -Force"
+```
+
+```bash
+# macOS / Linux：先删除旧目录再运行安装命令
+rm -rf ~/.dsh/.agent-presets/resume-skills
+curl -fsSL https://raw.githubusercontent.com/Chasen-Liao/dsh-resume-skills/main/install.sh | bash
+```
+
+### 方式二：手动安装
+
 ```powershell
 # 1. 下载插件（任选其一）
 git clone https://github.com/Chasen-Liao/dsh-resume-skills.git
